@@ -65,7 +65,7 @@ def sensitivity_frontier(sens):
                 textcoords="offset points", xytext=(-70, -30), fontsize=9, color=PROPUESTA, weight="bold")
     ax.set_xlabel("Días de inventario")
     ax.set_ylabel("Nivel de servicio (fill rate, %)")
-    ax.set_title("Más inventario no compra más servicio")
+    ax.set_title("Fill rate y días de inventario según la cobertura")
     ax.legend(frameon=False, loc="lower right")
     save(fig, "03_sensibilidad.png")
 

@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "La propuesta baja costo en los ocho productos. ",
+                    "value": "El costo baja en los ocho productos. ",
                     "textStyle": {
                       "fontFamily": "Segoe UI Semibold",
                       "fontSize": "10pt",
@@ -32,7 +32,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "En el grano orgánico el fill rate baja levemente porque su pronóstico (ingenuo estacional) no capta el crecimiento del producto.",
+                    "value": "En grano orgánico el fill rate baja a 99.6 % porque el pronóstico se queda corto.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "10pt",

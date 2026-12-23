@@ -32,7 +32,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "El error del pronóstico, y no la variabilidad de la demanda, define el stock de seguridad.",
+                    "value": "El stock de seguridad usa el error del pronóstico.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "10pt",

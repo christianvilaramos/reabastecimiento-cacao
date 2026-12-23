@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "No. ",
+                    "value": "La propuesta tiene el menor costo en los cuatro casos. ",
                     "textStyle": {
                       "fontFamily": "Segoe UI Semibold",
                       "fontSize": "10pt",
@@ -32,7 +32,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Con poca cobertura la regla actual sufre quiebres en temporada alta; con mucha, acumula inventario. La propuesta tiene el menor costo en todos los escenarios.",
+                    "value": "Con 6 semanas la regla actual tiene quiebres en temporada alta; con 12 acumula inventario.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "10pt",

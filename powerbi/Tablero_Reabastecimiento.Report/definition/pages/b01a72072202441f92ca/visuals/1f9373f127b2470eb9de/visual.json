@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "La regla actual pide cada 4 semanas hasta cubrir 10 semanas de demanda promedio. ",
+                    "value": "Actual: cada 4 semanas, hasta cubrir 10 semanas de demanda promedio. ",
                     "textStyle": {
                       "fontFamily": "Segoe UI Semibold",
                       "fontSize": "10pt",
@@ -32,7 +32,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "La propuesta pide un lote económico cuando el inventario cae bajo un punto de reorden que sigue el pronóstico, y así anticipa la temporada alta de agosto a octubre.",
+                    "value": "Propuesta: lote económico al llegar al punto de reorden, que se mueve con el pronóstico.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "10pt",

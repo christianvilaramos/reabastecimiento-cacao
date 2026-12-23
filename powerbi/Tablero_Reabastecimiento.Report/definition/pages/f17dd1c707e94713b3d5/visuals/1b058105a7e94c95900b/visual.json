@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "¿El resultado depende del supuesto de la política actual?",
+                    "value": "Sensibilidad a la cobertura de la regla actual",
                     "textStyle": {
                       "fontFamily": "Segoe UI Semibold",
                       "fontSize": "18pt",
